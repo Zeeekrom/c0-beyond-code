@@ -2,13 +2,13 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**A series on ways of thinking and working: learn one, use it once on something real, write down what happened.** This one repository holds the whole series, C1 and C2 included.
+**Ways of thinking and working, learned from courses, from public writing and from practice, and checked on real projects.** This one repository holds the whole series, C1 and C2 included.
 
 ## What this is
 
 AI has made code, text and ideas cheap to produce. Three things are still hard: deciding what to ask, deciding whether to believe the answer, and doing something useful with everything that turns up. This series works on those.
 
-Each study takes one way of working, tries it on a real project and records what changed, including when it did not help. The subject is the idea and how people and AI share the work. Where a technology is needed, it belongs to the T series.
+C1 is about thinking: how to ask, doubt, design and decide. C2 is about turning what turns up each day into something used. The main subject is the idea and how people and AI share the work. Some technology appears where it helps; understanding it in depth belongs to the T series.
 
 The first two start with AI because I work with it every day. The series is not limited to AI: how organisations decide, how to put a case to people and what the rules require are all in scope.
 
@@ -18,36 +18,30 @@ The numbers: **C0** is this front page. **P** numbers are my product projects, s
 
 | No. | Study | The question | State | Draws on | Read |
 |---|---|---|---|---|---|
-| **C1** | Engineering Thinking in the AI Era: Explorable Lessons | How do you frame a question, test an answer and build in a safeguard? Can someone see the difference for themselves in a few minutes? | Planned | P1, P8, P9, T3 | [C1](c1-engineering-thinking/README.md) |
-| **C2** | Turning Ideas into Projects | Good ideas turn up every day. How can people and AI get them tried, and then adopted or dropped? | Two of seven steps in use, the rest planned | T1, P series | [C2](c2-ideas-into-projects/README.md) |
+| **C1** | Thinking Methods for the AI Era | How do you ask well, doubt well, design so that mistakes surface, and decide what to hand over? | Eighteen methods collected; interactive lessons planned | Anthropic and OpenAI courses, P and T projects | [C1](c1-thinking-methods/README.md) |
+| **C2** | AI Radar | Good ideas turn up every day. How do they get found, tried, and then used or dropped? | Radar and choosing in use; the rest planned | AI Radar, T1, T3, P series | [C2](c2-ai-radar/README.md) |
 
-### C1 · Engineering Thinking in the AI Era
+### C1 · Thinking Methods for the AI Era
 
-Short, hands-on lessons. You do the same task with and without one method and see what changes. The cases come from things that happened in my own projects: a figure that moves from 88% to 96% when the definition changes, a bug that passed every check, an AI reviewer that talked itself into approving.
+What non-technical courses teach about critical thinking, asking, engineering thinking and working with AI, put in my own words and set against what happened in my projects. The official Anthropic and OpenAI courses are one main way in, and my own practice is the other. Interactive lessons are one way to show the result.
 
-### C2 · Turning Ideas into Projects
+### C2 · AI Radar
 
-A way for a person and AI to work together. AI filters the day's news and I choose; AI proposes where an idea could help, and I approve. Unproven ideas go through a small trial in T1 first, and those that hold up move into the P series. The outcome is recorded either way.
+A radar that reads RSS feeds, X, official repositories and research twice a day, and the loop behind it: I choose, AI links the idea to a project, I approve, T1 tries what is unproven, a P project uses what holds up, and the outcome tells the radar what to look for next.
 
 ## How P, T and C fit together
 
 ```mermaid
 flowchart LR
-  C["C · how to think and work"] -- "ideas worth trying" --> T["T · understand one technology"]
-  C -- "checked ideas, ways of working" --> P["P · systems built from real needs"]
+  C2["C2 · AI Radar finds ideas"] -- "unproven" --> T["T · understand one technology"]
+  C2 -- "checked" --> P["P · systems built from real needs"]
   T -- "what holds up" --> P
-  P -- "what to understand next" --> T
-  P -- "cases and lessons" --> C
+  C1["C1 · thinking methods"] -- "ways of working" --> P
+  P -- "cases and lessons" --> C1
+  P -- "outcomes, open problems" --> C2
 ```
 
-The step from T to P is already in use; [T0](https://github.com/Zeeekrom/t0-tech-lab#already-used-in-real-projects) lists where. The steps to and from C are planned.
-
-## How a study works
-
-1. **Learn.** Take one method and say in plain words what it claims.
-2. **Use.** Apply it once, to a real task in one of my projects.
-3. **Review.** Compare with and without it. Keep the cases where it made no difference or made things worse.
-4. **Write it up.** One page: name, when to use it, how, what it costs, when not to use it, and the evidence.
+The step from T to P is already in use; [T0](https://github.com/Zeeekrom/t0-tech-lab#already-used-in-real-projects) lists where. C1 already draws on cases from P; the other steps to and from C are planned.
 
 ## Rules the series keeps
 
