@@ -18,12 +18,12 @@ The numbers: **C0** is this front page. **P** numbers are my product projects, s
 
 | No. | Study | The question | State | Draws on | Read |
 |---|---|---|---|---|---|
-| **C1** | Thinking Methods for the AI Era | How do you ask well, doubt well, design so that mistakes surface, and decide what to hand over? | Eighteen methods collected; interactive lessons planned | Anthropic and OpenAI courses, P and T projects | [C1](c1-thinking-methods/README.md) |
+| **C1** | Thinking Methods for the AI Era | How do you ask well, doubt well, design so that mistakes surface, and decide what to hand over? | Eighteen methods collected; interactive lessons planned | Anthropic courses, public OpenAI handouts, P and T projects | [C1](c1-thinking-methods/README.md) |
 | **C2** | AI Radar | Good ideas turn up every day. How do they get found, tried, and then used or dropped? | Radar and choosing in use; the rest planned | AI Radar, T1, T3, P series | [C2](c2-ai-radar/README.md) |
 
 ### C1 · Thinking Methods for the AI Era
 
-What non-technical courses teach about critical thinking, asking, engineering thinking and working with AI, put in my own words and set against what happened in my projects. The official Anthropic and OpenAI courses are one main way in, and my own practice is the other. Interactive lessons are one way to show the result.
+What non-technical courses teach about critical thinking, asking, engineering thinking and working with AI, put in my own words and set against what happened in my projects. Official Anthropic courses and public OpenAI handouts are one main way in, and my own practice is the other. Interactive lessons are one way to show the result.
 
 ### C2 · AI Radar
 
