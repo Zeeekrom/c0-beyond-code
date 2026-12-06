@@ -80,7 +80,7 @@ Management research calls this ability *absorptive capacity*: recognising the va
 
 ## A public edition
 
-A public edition of what I chose is planned, with a link to each original source, its date and one line on why it matters. My notes and the full digest stay private.
+A public edition of what I chose is planned, with a link to each original source, its date and one line on why it matters. My notes and the full digest stay private. Cross-session memory and read-only triage experiments are being prototyped in [T7](https://github.com/Zeeekrom/t0-tech-lab#t7--personal-memory--intelligence-loop), while security screening of external ideas feeds into [T1.1](https://github.com/Zeeekrom/t0-tech-lab#t1--ai-mini-lab-and-t11t14-tracks).
 
 ## Status
 

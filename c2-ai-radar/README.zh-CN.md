@@ -80,7 +80,7 @@ flowchart LR
 
 ## 公开版
 
-计划把我挑出来的公开成一版，每条给出原文链接、日期和一句为什么值得看。我的备注和完整日报不公开。
+计划把我挑出来的公开成一版，每条给出原文链接、日期和一句为什么值得看。我的备注和完整日报不公开。跨会话记忆与只读分诊闭环正在 [T7](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md#t7--个人记忆与情报闭环) 做早期原型验证，外部想法的安全把关则对接 [T1.1](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md#t1--ai-小实验室及-t11t14-四个专项)。
 
 ## 状态
 

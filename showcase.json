@@ -1,0 +1,38 @@
+{
+  "series": "C",
+  "frontPage": "https://github.com/Zeeekrom/c0-beyond-code",
+  "items": [
+    {
+      "id": "thinking-methods",
+      "code": "C1",
+      "title": "Thinking Methods for the AI Era",
+      "zhTitle": "AI 时代的思维方法",
+      "stage": "Eighteen methods collected; lessons planned",
+      "zhStage": "收了十八条，互动课计划中",
+      "line": "How to ask, how to doubt an answer, how to engineer against mistakes, and how people and AI share the work.",
+      "zhLine": "怎么提问、怎么批判地看答案、怎么用工程思维把关、人和 AI 怎么分工。",
+      "applied": "Eighteen methods from official Anthropic courses, public OpenAI handouts and my own projects, fifteen of them with a real case. Interactive lessons are planned.",
+      "zhApplied": "从 Anthropic 的官方课程、OpenAI 的公开讲义和自己的项目里收了十八条，十五条有真事可对照。互动课计划中。",
+      "page": "https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.md",
+      "zhPage": "https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.zh-CN.md",
+      "alt": "Eighteen methods in five groups, fifteen of them filled in",
+      "zhAlt": "五组十八条方法，其中十五条是实心的"
+    },
+    {
+      "id": "ai-radar",
+      "code": "C2",
+      "title": "AI Radar",
+      "zhTitle": "AI 雷达",
+      "stage": "Radar and choosing in use; the rest planned",
+      "zhStage": "雷达和人来挑在用，其余计划中",
+      "line": "Twice a day it looks for ideas in RSS feeds, X, official repositories and research.",
+      "zhLine": "一天两次，从 RSS、X、官方仓库和研究里找想法。",
+      "applied": "I choose, AI links the idea to a project, I approve; T1 tries what is unproven, P projects use what holds up, and the outcome tells the radar what to look for next. The radar is in use; the rest of the loop is planned.",
+      "zhApplied": "我来挑，AI 连到项目，我来批；拿不准的 T1 先试，站得住的用进 P 项目，结果再告诉雷达下一次找什么。雷达在用，后半段计划中。",
+      "page": "https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.md",
+      "zhPage": "https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.zh-CN.md",
+      "alt": "A loop of six steps: the first two in use, the other four planned",
+      "zhAlt": "六步的循环：前两步在用，后四步计划中"
+    }
+  ]
+}
