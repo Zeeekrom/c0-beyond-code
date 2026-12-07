@@ -85,24 +85,38 @@ I also have no data yet on whether cutting context keeps quality. T6 is meant to
 
 ## One way to show it: interactive lessons
 
-Some methods are easier to feel than to read. For those I plan short lessons in which you drag, switch and re-run the same task with and without the method, a form known as an *explorable explanation* [1].
+Some methods are easier to feel than to read. For those I plan short lessons in which you predict, switch rules, and re-run the same task with and without the method, a form known as an *explorable explanation* [1].
 
-| Lesson | Method | What you do |
-|---|---|---|
-| **Define it before you ask** | 1 | Sort a few made-up address pairs, and see which figure your definition gives on P8's real totals |
-| **Who checks the checker?** | 8, 9 | Switch checks on and off and see what each one misses |
-| **Instruction or safeguard?** | 10 | Move rules between prompt and code and send the same requests again |
+### How the lessons are designed
+
+Before building anything, I looked at how public AI courses teach non-technical habits—specifically [Claude Academy](https://academy.claude.com) (short team simulations, toggleable capability switches, "describe and discern" stress tests, and self-checks that export a prompt), [OpenAI Academy](https://academy.openai.com) public Skill Labs and handouts (shared sample files, workflow worksheets, and pre-share checklists), and Bret Victor's *Explorable Explanations* (inline controls that update the whole argument in real time).
+
+Three lessons from that comparison shape how C1 is built:
+
+1. **Connect a small choice to the big number.** Clicking buttons to swap canned text teaches nothing. Every lesson links concrete, readable examples directly to the aggregate outcome (*ladder of abstraction*): flip one rule on a sample case and watch the full total recalculate.
+2. **Predict before you see the answer.** Passive animations are easy to watch and forget. Each lesson asks for a quick intuition call up front, then reveals the outcome using your own rule choices.
+3. **Compare two reasonable rules, then take one line to work.** Real work rarely has a single multiple-choice answer. Lessons show two realistic viewpoints side by side, end with one transfer question on a new scenario, and let you copy a short starter prompt or checklist line into your own workflow.
+
+Each lesson follows four steps—**Predict → Try → Compare → Transfer**—runs as plain static web logic with zero live API calls, and keeps recorded numbers from real projects strictly separate from simulated or illustrative cases.
+
+### Planned lessons
+
+| Lesson | Method | What you do | Prototype design |
+|---|---|---|---|
+| **Define it before you ask** | 1 | Predict the outcome, sort a few made-up address pairs, and watch P8's real 36,578-record totals move | [Lesson 1 design](prototype-lesson-01.md) |
+| **Who checks the checker?** | 8, 9 | Switch checks on and off (self-tests, linter, human review, independent test) and see what slips past all of them | Planned |
+| **Instruction or safeguard?** | 10 | Move rules between prompt and code and send the same requests again | Planned |
 
 Recorded results and simulated ones will be marked apart.
 
 ## Status
 
-Methods collected; lessons planned, none built. Part of the C series: [C0 · Beyond Code](../README.md).
+Methods collected; interaction design notes written; Lesson 1 prototype designed (not built yet). Part of the C series: [C0 · Beyond Code](../README.md).
 
 Which of these do you use at work, and what is missing? [Message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-The methods are summarised in my own words; no course text, scenario or design is reproduced. The courses belong to their publishers, who are not affiliated with this repository and have not endorsed it. Follow the links to take them.
+The methods are summarised in my own words; no course text, scenario or design is reproduced. The courses belong to their publishers, who are not affiliated with this repository and have not endorsed it. Follow the links to take them. Interactive layout ideas draw on Bret Victor's *Explorable Explanations*.
 
 [1] Bret Victor, *Explorable Explanations*, 2011. https://worrydream.com/ExplorableExplanations/
 
-Last updated 1 December 2026. © 2026 C0 Beyond Code. All rights reserved; see [LICENSE](../LICENSE).
+Last updated 7 December 2026. © 2026 C0 Beyond Code. All rights reserved; see [LICENSE](../LICENSE).

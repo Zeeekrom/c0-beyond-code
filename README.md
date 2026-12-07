@@ -18,7 +18,7 @@ The numbers: **C0** is this front page. **P** numbers are my product projects, s
 
 | No. | Study | The question | State | Draws on | Read |
 |---|---|---|---|---|---|
-| **C1** | Thinking Methods for the AI Era | How do you ask well, doubt well, design so that mistakes surface, and decide what to hand over? | Eighteen methods collected; interactive lessons planned | Anthropic courses, public OpenAI handouts, P and T projects | [C1](c1-thinking-methods/README.md) |
+| **C1** | Thinking Methods for the AI Era | How do you ask well, doubt well, design so that mistakes surface, and decide what to hand over? | Eighteen methods collected; lesson design notes and Lesson 1 prototype spec written | Anthropic courses, public OpenAI handouts, P and T projects | [C1](c1-thinking-methods/README.md) |
 | **C2** | AI Radar | Good ideas turn up every day. How do they get found, tried, and then used or dropped? | Radar and choosing in use; the rest planned | AI Radar, T1, T3, P series | [C2](c2-ai-radar/README.md) |
 
 ### C1 · Thinking Methods for the AI Era
@@ -54,6 +54,6 @@ The step from T to P is already in use; [T0](https://github.com/Zeeekrom/t0-tech
 
 If you have met the same problems at work, I would like to hear how you handle them: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-At the planning stage; no code is published here. Last updated 1 December 2026. These are independent personal studies, not affiliated with or endorsed by any organisation or vendor. Figures about P and T projects come from those projects' own public pages.
+At the planning and design stage; no interactive code is published yet. Last updated 7 December 2026. These are independent personal studies, not affiliated with or endorsed by any organisation or vendor. Figures about P and T projects come from those projects' own public pages.
 
 © 2026 C0 Beyond Code. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
