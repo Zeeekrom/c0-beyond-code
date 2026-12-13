@@ -83,6 +83,12 @@ I also have no data yet on whether cutting context keeps quality. T6 is meant to
 3. **Compare**, and keep the cases where it did nothing.
 4. **Keep or drop** it, on one page: when to use it, how, what it costs, when not to use it, the evidence.
 
+## One way to show it: interactive lessons
+
+Some methods are easier to feel than to read. For those I plan short lessons in which you predict, switch rules, and re-run the same task with and without the method, a form known as an *explorable explanation* [1].
+
+Recorded results and simulated ones will be marked apart.
+
 ## Status
 
 Methods collected; lessons still being designed (not built yet). Part of the C series: [C0 · Beyond Code](../README.md).

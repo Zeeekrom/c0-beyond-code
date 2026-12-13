@@ -31,7 +31,7 @@ Management research calls this ability *absorptive capacity*: recognising the va
 
 ## A public edition
 
-My notes and the full digest stay private.
+A public edition of what I chose is planned. My notes and the full digest stay private.
 
 ## Status
 
