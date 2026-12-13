@@ -6,17 +6,21 @@
 
 ## 想法
 
-每天都有好想法，多数停在“有意思，以后再做”。AI 雷达是想法进来的地方：从 RSS、X、官方仓库和研究里收消息，每天出日报。C2 是这个雷达，加上后面的整条路，走到一个想法改变了某个项目，或者写明理由放弃为止。
+每天都有好想法，多数停在“有意思，以后再做”。AI 雷达是想法进来的地方：每天一份 AI 新动态日报。C2 是这个雷达，加上后面的整条路，走到一个想法改变了某个项目，或者写明理由放弃为止。
 
-## 内循环
+## 结果，以及和其他项目怎么配合
 
-现在在跑的是开头一段：雷达，加上我来挑。后面把想法试过、用进项目，再让结果告诉雷达下一次找什么，都还在计划。
+**做出了什么**
 
-## 雷达
+- 2026 年 12 月 6 日到 13 日：5 次分诊出了 57 条候选待办，每条写明给哪个项目、为什么对得上。
+- 12 月 7 日有一次分诊读了 113 条雷达消息，提出 7 个行动。
+- 删掉的条目连同理由一起存档，不会悄悄丢掉。
 
-一天两次，在 GitHub Actions 上跑。
+**和其他项目怎么配合**
 
-用到 Python、GitHub Actions、GitHub Issues（当界面）、RSS、X API 和 Gemini API。它是 [TrendRadar](https://github.com/sansan0/TrendRadar)（GPL-3.0）改成的私人版本。
+- 雷达喂给 [T7](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) 的每日分诊，由它把每一条和 P、T 项目对照。
+- 我一条一条批。批了的写进对应项目的待办，或者交给 [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) 的 AI 员工；代码要我再点一次头才进项目。
+- 12 月 13 日起雷达由 T7 维护。
 
 ## 边界
 
@@ -35,7 +39,7 @@
 
 ## 状态
 
-雷达和我来挑在用，其余计划中。属于 C 系列：[C0 · 代码之外的能力](../README.zh-CN.md)。
+在用：雷达喂给 T7 的每日分诊，批了的条目进到项目里。属于 C 系列：[C0 · 代码之外的能力](../README.zh-CN.md)。
 
 你们团队里，有人转了一篇文章，怎么变成工作上的一处改动？想和你对一对：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。
 

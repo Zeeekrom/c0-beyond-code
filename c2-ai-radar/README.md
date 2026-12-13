@@ -6,17 +6,21 @@
 
 ## The idea
 
-Good ideas turn up every day, and most of them stop at "interesting, I'll come back to it". The AI Radar is where ideas come in: a daily digest built from RSS feeds, X, official repositories and research. C2 is the radar plus everything that happens after it, until an idea has changed a project or been dropped for a reason.
+Good ideas turn up every day, and most of them stop at "interesting, I'll come back to it". The AI Radar is where ideas come in: a daily digest of what is new in AI. C2 is the radar plus everything that happens after it, until an idea has changed a project or been dropped for a reason.
 
-## The loop
+## Results, and how it fits with the other projects
 
-The start of the loop runs today: the radar, and my choosing. Trying ideas, using them in projects and letting the outcome tell the radar what to look for next are all planned.
+**What it has produced**
 
-## The radar
+- 6 to 13 December 2026: 5 triage runs produced 57 candidate to-dos, each naming the project it is for and why it matches.
+- On 7 December one run read 113 radar items and proposed 7 actions.
+- Items that are dropped are archived with the reason, so nothing is lost quietly.
 
-Runs twice a day on GitHub Actions.
+**How it works with the other projects**
 
-Built with Python, GitHub Actions, GitHub Issues as the interface, RSS, the X API and the Gemini API. It is a private adaptation of [TrendRadar](https://github.com/sansan0/TrendRadar) (GPL-3.0).
+- The radar feeds the daily triage in [T7](https://github.com/Zeeekrom/personal-memory-radar-showcase), which matches each item against the P and T projects.
+- I approve item by item. Approved items go into the to-do list of the project they belong to, or on to the AI workers in [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase); code reaches the project only after I approve it again.
+- T7 has maintained the radar since 13 December 2026.
 
 ## Limits
 
@@ -35,7 +39,7 @@ A public edition of what I chose is planned. My notes and the full digest stay p
 
 ## Status
 
-The radar and my choosing are in use; the rest is planned. Part of the C series: [C0 · Beyond Code](../README.md).
+In use: the radar feeds T7's daily triage, and approved items reach the projects. Part of the C series: [C0 · Beyond Code](../README.md).
 
 How does your team get from an article someone shared to a change in the work? I would like to compare notes: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 

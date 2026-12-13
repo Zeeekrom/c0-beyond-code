@@ -87,11 +87,31 @@ I also have no data yet on whether cutting context keeps quality. T6 is meant to
 
 Some methods are easier to feel than to read. For those I plan short lessons in which you predict, switch rules, and re-run the same task with and without the method, a form known as an *explorable explanation* [1].
 
+### How the lessons are designed
+
+Before building anything, I looked at how public AI courses teach non-technical habits—specifically [Claude Academy](https://academy.claude.com) (short team simulations, toggleable capability switches, "describe and discern" stress tests, and self-checks that export a prompt), [OpenAI Academy](https://academy.openai.com) public Skill Labs and handouts (shared sample files, workflow worksheets, and pre-share checklists), and Bret Victor's *Explorable Explanations* (inline controls that update the whole argument in real time).
+
+Three lessons from that comparison shape how C1 is built:
+
+1. **Connect a small choice to the big number.** Clicking buttons to swap canned text teaches nothing. Every lesson links concrete, readable examples directly to the aggregate outcome (*ladder of abstraction*): flip one rule on a sample case and watch the full total recalculate.
+2. **Predict before you see the answer.** Passive animations are easy to watch and forget. Each lesson asks for a quick intuition call up front, then reveals the outcome using your own rule choices.
+3. **Compare two reasonable rules, then take one line to work.** Real work rarely has a single multiple-choice answer. Lessons show two realistic viewpoints side by side, end with one transfer question on a new scenario, and let you copy a short starter prompt or checklist line into your own workflow.
+
+Each lesson follows four steps—**Predict → Try → Compare → Transfer**—runs as plain static web logic with zero live API calls, and keeps recorded numbers from real projects strictly separate from simulated or illustrative cases.
+
+### Planned lessons
+
+| Lesson | Method | What you do | Prototype design |
+|---|---|---|---|
+| **Define it before you ask** | 1 | Predict the outcome, sort a few made-up address pairs, and watch P8's real 36,578-record totals move | [Lesson 1 design](prototype-lesson-01.md) |
+| **Who checks the checker?** | 8, 9 | Switch checks on and off (self-tests, linter, human review, independent test) and see what slips past all of them | Planned |
+| **Instruction or safeguard?** | 10 | Move rules between prompt and code and send the same requests again | Planned |
+
 Recorded results and simulated ones will be marked apart.
 
 ## Status
 
-Methods collected; lessons still being designed (not built yet). Part of the C series: [C0 · Beyond Code](../README.md).
+Methods collected; interaction design notes written; Lesson 1 prototype designed (not built yet). Part of the C series: [C0 · Beyond Code](../README.md).
 
 Which of these do you use at work, and what is missing? [Message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
