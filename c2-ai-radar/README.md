@@ -4,6 +4,11 @@
 
 **Find ideas, try them, use them in a project, and let the result steer the next search**
 
+> [!IMPORTANT]
+> **Invite-only reading room: the full write-up of this project.** Design notes, decisions, data and worked examples that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
+>
+> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/c2/)
+
 ## The idea
 
 Good ideas turn up every day, and most of them stop at "interesting, I'll come back to it". The AI Radar is where ideas come in: a daily digest of what is new in AI. C2 is the radar plus everything that happens after it, until an idea has changed a project or been dropped for a reason.

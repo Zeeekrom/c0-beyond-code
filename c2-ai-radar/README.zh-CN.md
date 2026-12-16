@@ -4,6 +4,11 @@
 
 **找到想法，试一次，用进项目，再让结果决定下一次找什么**
 
+> [!IMPORTANT]
+> **受邀资料室：这个项目的完整介绍。** 有本页没放的设计说明、取舍、数据和样例。第一次来请先申请，获批的邮箱才收得到登录验证码。
+>
+> [![申请查看](https://img.shields.io/badge/%E7%94%B3%E8%AF%B7%E6%9F%A5%E7%9C%8B-f0b44c?style=for-the-badge)](https://invite.evanh.dev/zh/request/) [![已获批准？登录 →](https://img.shields.io/badge/%E5%B7%B2%E8%8E%B7%E6%89%B9%E5%87%86%EF%BC%9F%E7%99%BB%E5%BD%95%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/zh/c2/)
+
 ## 想法
 
 每天都有好想法，多数停在“有意思，以后再做”。AI 雷达是想法进来的地方：每天一份 AI 新动态日报。C2 是这个雷达，加上后面的整条路，走到一个想法改变了某个项目，或者写明理由放弃为止。

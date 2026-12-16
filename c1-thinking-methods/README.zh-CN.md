@@ -4,6 +4,11 @@
 
 **学怎么问、怎么怀疑、怎么设计、怎么决定，再拿真事检验**
 
+> [!IMPORTANT]
+> **受邀资料室：这个项目的完整介绍。** 有本页没放的设计说明、取舍、数据和样例。第一次来请先申请，获批的邮箱才收得到登录验证码。
+>
+> [![申请查看](https://img.shields.io/badge/%E7%94%B3%E8%AF%B7%E6%9F%A5%E7%9C%8B-f0b44c?style=for-the-badge)](https://invite.evanh.dev/zh/request/) [![已获批准？登录 →](https://img.shields.io/badge/%E5%B7%B2%E8%8E%B7%E6%89%B9%E5%87%86%EF%BC%9F%E7%99%BB%E5%BD%95%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/zh/c1/)
+
 ## 想法
 
 AI 工具每个月都在变，用好它的思维变得慢得多：怎么提问题，答案信几分，怎么做出不会悄悄出错的东西，什么交出去、什么留在手里。这些都不用写代码，却天天用得上。

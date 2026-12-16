@@ -4,6 +4,11 @@
 
 **Learning how to ask, doubt, design and decide, and checking it against real work**
 
+> [!IMPORTANT]
+> **Invite-only reading room: the full write-up of this project.** Design notes, decisions, data and worked examples that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
+>
+> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/c1/)
+
 ## The idea
 
 AI tools change every month. The thinking behind using them well changes more slowly: how to put a question, how far to believe an answer, how to build something that cannot quietly go wrong, what to hand over and what to keep. None of it needs code, and all of it shows up in daily work.
