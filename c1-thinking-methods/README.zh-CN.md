@@ -23,7 +23,7 @@ C1 把这些方法收到一处，用自己的话写，再拿自己的项目检�
 | **自己的实战** | P、T 项目里做对和做错的事 |
 | **其他公开资料** | 有用的陆续加 |
 
-这是第一遍，2026 年 12 月 1 日在 AI 协助下整理。我学到哪门课，就对照原文核对哪几条。
+第一遍是 2026 年 12 月 1 日在 AI 协助下整理的。12 月 18 日对照 Claude Academy 的原文核了一遍，改了九条的说法或出处；OpenAI 那几条还没核。
 
 ## 目前收了哪些
 
@@ -44,40 +44,42 @@ C1 把这些方法收到一处，用自己的话写，再拿自己的项目检�
 |---|---|---|---|
 | **5 查具体的** | 人名、日期、数字、引文、链接最容易编。口气肯定不算证据 | [能力与局限](https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction) | C0：这里的数字发布前都和来源页对过 |
 | **6 事实、推断、未知分开** | 指定能用的来源。“来源里没有”也是答案 | [OpenAI](https://academy.openai.com/public/clubs/government/resources/legal-workflows) | P9：助手会说证据不足。P8：哪边对不知道，就写不知道 |
-| **7 请它反对** | 带着错的前提去问，多半得到附和 | [能力与局限](https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character) | 还没试 |
+| **7 请它反对** | 带着错的前提去问，它容易顺着你说。要明着请它反对 | [能力与局限](https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character) | 还没试 |
 | **8 换几个角度看** | 对不对、好不好、合不合适、好不好用、负不负责。“能跑”只占一项 | [Builders](https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code) | P9：代码过了测试、检查和人工审查，日志时区还是错的 |
 
 ### 工程思维
 
 | 方法 | 一句话 | 从哪学的 | 我自己的事 |
 |---|---|---|---|
-| **9 让别人来查** | 做的人和查的人是同一个，盲点也一样 | 自己的实战；[人机团队](https://academy.claude.com/courses/building-effective-human-agent-teams/organizational-checklist) | P9：出错的代码和它的测试是同一个模型写的。T5：由另一家的智能体审 |
-| **10 必须成立的写进代码** | 叮嘱只是让它更可能，代码里的检查才是强制 | [开发手册](https://academy.claude.com/courses/ai-native-sdlc-playbook/hooks-as-approval-gates) | P9：更严的提示词没拦住 AI 审查员放行坏草稿，重跑测试拦住了。P1：加规则之前，59 条动过手脚的请求放过了 20 条 |
-| **11 干活的改不了测试** | 先写会失败的测试，再保护它 | [开发手册](https://academy.claude.com/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop) | T3 查 P9：修两个缺陷的智能体不许改测试 |
-| **12 上下文要省着用** | 塞得多，要紧的反而被忽略 | [能力与局限](https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory) | T5：开场上下文减了 52% 和 70%，对质量的影响还没量 |
+| **9 让别人来查** | 做的人和查的人是同一个，盲点也一样 | 自己的实战；[开发手册](https://academy.claude.com/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop) | P9：出错的代码和它的测试是同一个模型写的。T5：由另一家的智能体审 |
+| **10 必须成立的写进代码** | 叮嘱只是让它更可能，代码里的检查才是强制，还要放在干活的人关不掉的地方 | 自己的实战；[开发手册](https://academy.claude.com/courses/ai-native-sdlc-playbook/hooks-as-approval-gates) | P9：更严的提示词没拦住 AI 审查员放行坏草稿，重跑测试拦住了。P1：加规则之前，59 条动过手脚的请求放过了 20 条 |
+| **11 干活的改不了测试** | 修 bug 先写会失败的测试，修的人改不了它 | [开发手册](https://academy.claude.com/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop) | T3 查 P9：修两个缺陷的智能体不许改测试 |
+| **12 要紧的放前面** | 窗口满了会悄悄截掉，埋在长输入中间的容易被忽略 | [能力与局限](https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory) | T5：开场上下文减了 52% 和 70%，对质量的影响还没量 |
 
 ### 人机分工
 
 | 方法 | 一句话 | 从哪学的 | 我自己的事 |
 |---|---|---|---|
-| **13 先拆问题再分工** | 先把问题拆开，再问哪块给 AI | [Fluency](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation) | P1：模型建议，固定规则判定，人批准 |
-| **14 一件事一个负责人，公开写着** | 智能体也算，写在大家都看得到的地方 | [人机团队](https://academy.claude.com/courses/building-effective-human-agent-teams/organizational-checklist) | T5：所有活在一块看板上，先领再做 |
+| **13 先拆问题再分工** | 先把问题拆开，再问哪块给 AI | [Builders](https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit)；[Fluency](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation) | P1：模型建议，固定规则判定，人批准 |
+| **14 一件事一个负责人，公开写着** | 智能体也算，写在大家都看得到的地方 | [人机团队](https://academy.claude.com/courses/building-effective-human-agent-teams/practical-ways-to-get-started) | T5：所有活在一块看板上，先领再做 |
 | **15 写明什么时候停** | 数据缺、过期、互相矛盾，就停下找人 | [OpenAI](https://academy.openai.com/public/resources/skill-lab-template-agent-requirements-doc-2026-04-30) | P9：同一笔付款两种说法，交给人 |
-| **16 权限一步步放** | 先给查得了的活，连着做好几次再放宽 | [人机团队](https://academy.claude.com/courses/building-effective-human-agent-teams/practical-ways-to-get-started) | P9：每周的智能体只能开草稿 PR |
+| **16 权限一步步放** | 先给查得了的活。同一类活连着做好几次，再放宽这一类 | [人机团队](https://academy.claude.com/courses/building-effective-human-agent-teams/practical-ways-to-get-started) | P9：每周的智能体只能开草稿 PR |
 
 ### 责任
 
 | 方法 | 一句话 | 从哪学的 | 我自己的事 |
 |---|---|---|---|
-| **17 先提、先看、再批** | 没人看过之前，不发、不改、不分享 | [OpenAI](https://academy.openai.com/public/resources/skill-lab-handout-managing-daily-work) | P1、P9、T5：智能体不能批准、不能合并 |
+| **17 先提、先看、再批** | 没人看过之前，不发、不改、不分享 | [开发手册](https://academy.claude.com/courses/ai-native-sdlc-playbook/hooks-as-approval-gates)；[OpenAI](https://academy.openai.com/public/resources/skill-lab-handout-managing-daily-work) | P1、P9、T5：智能体不能批准、不能合并 |
 | **18 自己担着** | “AI 写的”不是理由。说清查过什么、没查什么 | [Fluency](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence)；[Builders](https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build) | 每个项目的页面都列出没做的 |
+
+第 18 条的“没查什么”是我自己加的：课里要求说明查过什么、AI 做了什么，没要求写没查的。
 
 ## 先不当真的说法
 
 批判性思考也要用在课程身上。下面两句听着有道理，读到的课文里没给数据：
 
-- 一套用 AI 的框架，换什么新模型都管用（Fluency）；
-- 写一份评分标准，是让人最快信任智能体的办法（人机团队）。
+- 一套用 AI 的框架，换什么新模型都管用（Fluency 的课程介绍）；
+- 给每件交给智能体的活写一份“过关”标准，扩大人和智能体之间的信任最快（人机团队第 5 课）。
 
 我自己也还没有数据证明，减了上下文质量不会掉。这件事归 T6 去查。
 
@@ -116,7 +118,7 @@ C1 把这些方法收到一处，用自己的话写，再拿自己的项目检�
 
 ## 状态
 
-方法已收集，互动设计思路已整理，第 1 课原型方案已写好（尚未开始做代码）。属于 C 系列：[C0 · 代码之外的能力](../README.zh-CN.md)。
+方法已收集，并对照 Claude Academy 原文核过一遍；互动设计思路已整理，第 1 课原型方案已写好（尚未开始做代码）。属于 C 系列：[C0 · 代码之外的能力](../README.zh-CN.md)。
 
 哪几条你在工作里用，还缺哪条？[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。
 
@@ -124,4 +126,4 @@ C1 把这些方法收到一处，用自己的话写，再拿自己的项目检�
 
 [1] Bret Victor, *Explorable Explanations*, 2011. https://worrydream.com/ExplorableExplanations/
 
-最后更新于 2026 年 12 月 13 日。© 2026 C0 Beyond Code，保留所有权利，见 [LICENSE](../LICENSE)。
+最后更新于 2026 年 12 月 18 日。© 2026 C0 Beyond Code，保留所有权利，见 [LICENSE](../LICENSE)。
