@@ -27,7 +27,7 @@ The first pass was made with AI help on 1 December 2026. On 18 December I checke
 
 ## The methods so far
 
-Eighteen methods in five groups. Fifteen have a case in my projects, and three have not been tried.
+Eighteen methods in five groups. Fifteen have a case in my projects, and three have not been tried. One more is a candidate, used once so far.
 
 ### Asking
 
@@ -73,6 +73,23 @@ Eighteen methods in five groups. Fifteen have a case in my projects, and three h
 | **18 Stand behind it** | "The AI wrote it" is no excuse. Say what was checked and what was not | [Fluency](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence); [Builders](https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build) | Each project page lists what is not built |
 
 In method 18, "what was not checked" is my own addition: the lessons ask you to say what was checked and what the AI did, not what was left out.
+
+### Candidate: ask for the map first
+
+| Method | In short | Learned from | In my own work |
+|---|---|---|---|
+| **19 Ask for the map, then the way** | AI answers what you ask, and you cannot ask about an idea you have never heard of. Get a list of terms first, then choose a direction | Own practice | C2: before changing how the AI radar recommends, I listed about thirty terms. "More of what I marked useful" was already my idea; "less of this" and "items at the top get clicked more anyway" I only saw on the list |
+
+How it goes:
+
+1. Think alone first and write it down, so the AI does not set the direction.
+2. Have the AI search other people's experience, courses and public writing, and return **terms only**.
+3. Give each term one line of explanation and one case from my own project.
+4. Talk them through one by one against the notes from step 1. Whatever is extra is what I learned.
+5. Start the work once the thinking has settled.
+6. Look back afterwards: which terms were really used?
+
+The first run has reached step 3. After all six, I will decide whether it joins the list.
 
 ## Claims not taken on trust
 
@@ -126,4 +143,4 @@ The methods are summarised in my own words; no course text, scenario or design i
 
 [1] Bret Victor, *Explorable Explanations*, 2011. https://worrydream.com/ExplorableExplanations/
 
-Last updated 18 December 2026. © 2026 C0 Beyond Code. All rights reserved; see [LICENSE](../LICENSE).
+Last updated 19 December 2026. © 2026 C0 Beyond Code. All rights reserved; see [LICENSE](../LICENSE).
