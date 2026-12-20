@@ -25,7 +25,7 @@
 
 - 雷达喂给 [T7](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) 的每日分诊，由它把每一条和 P、T 项目对照。
 - 我一条一条批。批了的写进对应项目的待办，或者交给 [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) 的 AI 员工；代码要我再点一次头才进项目。
-- 12 月 13 日起雷达由 T7 维护。
+- 雷达属于 C2；接进 T 系列的那部分（比如每日分诊）由 T7 维护。
 
 ## 边界
 
@@ -52,4 +52,4 @@
 
 [1] W. M. Cohen and D. A. Levinthal, "Absorptive Capacity: A New Perspective on Learning and Innovation", *Administrative Science Quarterly* 35(1), 1990. https://doi.org/10.2307/2393553
 
-最后更新于 2026 年 12 月 13 日。© 2026 C0 Beyond Code，保留所有权利，见 [LICENSE](../LICENSE)。
+最后更新于 2026 年 12 月 20 日。© 2026 C0 Beyond Code，保留所有权利，见 [LICENSE](../LICENSE)。

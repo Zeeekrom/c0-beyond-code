@@ -25,7 +25,7 @@ Good ideas turn up every day, and most of them stop at "interesting, I'll come b
 
 - The radar feeds the daily triage in [T7](https://github.com/Zeeekrom/personal-memory-radar-showcase), which matches each item against the P and T projects.
 - I approve item by item. Approved items go into the to-do list of the project they belong to, or on to the AI workers in [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase); code reaches the project only after I approve it again.
-- T7 has maintained the radar since 13 December 2026.
+- The radar belongs to C2. T7 maintains the part that connects it to the T series, such as the daily triage.
 
 ## Limits
 
@@ -52,4 +52,4 @@ How does your team get from an article someone shared to a change in the work? I
 
 [1] W. M. Cohen and D. A. Levinthal, "Absorptive Capacity: A New Perspective on Learning and Innovation", *Administrative Science Quarterly* 35(1), 1990. https://doi.org/10.2307/2393553
 
-Last updated 13 December 2026. © 2026 C0 Beyond Code. All rights reserved; see [LICENSE](../LICENSE).
+Last updated 20 December 2026. © 2026 C0 Beyond Code. All rights reserved; see [LICENSE](../LICENSE).
