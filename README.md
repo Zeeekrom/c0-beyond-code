@@ -20,7 +20,7 @@ The numbers: **C0** is this front page. **P** numbers are my product projects, s
 |---|---|---|---|---|---|
 | **C1** | Thinking Methods for the AI Era | How do you ask well, doubt well, design so that mistakes surface, and decide what to hand over? | Eighteen methods collected; lesson design notes and Lesson 1 prototype spec written | Anthropic courses, public OpenAI handouts, P and T projects | [C1](c1-thinking-methods/README.md) |
 | **C2** | AI Radar | Good ideas turn up every day. How do they get found, tried, and then used or dropped? | Radar and choosing in use; the rest planned | AI Radar, T1, T3, P series | [C2](c2-ai-radar/README.md) |
-| **C3** | AI Training Session | — | Being planned, with others | — | Website: [SoftGenius Club](https://www.softgeniusclub.com.au/); same name on LinkedIn |
+| **C3** | AI Training Session | — | Being planned: working with others, with me as a tutor; the rest is to be decided | — | LinkedIn: [SoftGenius Club](https://www.linkedin.com/company/softgenius-club/) · Website: [softgeniusclub.com.au](https://www.softgeniusclub.com.au/) |
 
 ### C1 · Thinking Methods for the AI Era
 

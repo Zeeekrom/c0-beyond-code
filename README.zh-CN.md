@@ -20,7 +20,7 @@ C1 讲思维：怎么问、怎么怀疑、怎么设计、怎么决定。C2 讲�
 |---|---|---|---|---|---|
 | **C1** | AI 时代的思维方法 | 怎么问得好、怀疑得对，怎么设计才能让错误露出来，什么该交给 AI？ | 收了十八条方法；互动设计思路与第 1 课原型方案已写好 | Anthropic 的课程、OpenAI 的公开讲义、P 和 T 项目 | [C1](c1-thinking-methods/README.zh-CN.md) |
 | **C2** | AI 雷达 | 每天都有好想法。怎么找到、怎么试、怎么决定用还是不用？ | 雷达和人来挑在用，其余计划中 | AI 雷达、T1、T3、P 系列 | [C2](c2-ai-radar/README.zh-CN.md) |
-| **C3** | AI Training Session | — | 筹划中，和他人合作 | — | 网站 [SoftGenius Club](https://www.softgeniusclub.com.au/)，领英同名 |
+| **C3** | AI Training Session | — | 筹划中：和他人合作，我担任讲师（tutor），其余待定 | — | 领英 [SoftGenius Club](https://www.linkedin.com/company/softgenius-club/) · 网站 [softgeniusclub.com.au](https://www.softgeniusclub.com.au/) |
 
 ### C1 · AI 时代的思维方法
 
