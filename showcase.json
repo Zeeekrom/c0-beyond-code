@@ -11,7 +11,7 @@
       "zhStage": "18 条方法与第 1 课方案",
       "line": "How to ask, how to doubt an answer, how to engineer against mistakes, and how people and AI share the work.",
       "zhLine": "怎么提问、怎么批判地看答案、怎么用工程思维把关、人和 AI 怎么分工。",
-      "applied": "Eighteen methods from Anthropic courses, OpenAI handouts and my own projects, fifteen with real cases; checked against the course texts, with a nineteenth on trial. The Lesson 1 prototype is specified on P8's 36,578 address points (88.46% vs 95.63%), not built yet.",
+      "applied": "Eighteen methods from Anthropic courses, OpenAI handouts and my projects, fifteen with real cases, checked against the course texts; a nineteenth on trial. Lesson 1 is specified on P8's 36,578 address points (88.46% vs 95.63%), not built yet.",
       "zhApplied": "从 Anthropic 官方课程、OpenAI 公开讲义和自己项目里收了十八条方法，十五条有真事对照；对照课程原文核过一遍，第十九条在试。第 1 课的原型方案用 P8 的 36,578 条地址比对数据写好了（88.46% vs 95.63%），还没写代码。",
       "page": "https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.md",
       "zhPage": "https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.zh-CN.md",
