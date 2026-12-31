@@ -9,6 +9,10 @@
 >
 > [![找我要项目材料](https://img.shields.io/badge/%E6%89%BE%E6%88%91%E8%A6%81%E9%A1%B9%E7%9B%AE%E6%9D%90%E6%96%99-f0b44c?style=for-the-badge)](https://invite.evanh.dev/zh/request/) [![已经开通？登录 →](https://img.shields.io/badge/%E5%B7%B2%E7%BB%8F%E5%BC%80%E9%80%9A%EF%BC%9F%E7%99%BB%E5%BD%95%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/zh/)
 
+<a href="images/poster.zh.jpg"><img src="images/poster.zh.jpg" width="300" alt="一页海报"></a>
+
+**一页海报** · [English](images/poster.en.jpg)
+
 ## 这是什么
 
 有了 AI，写代码、写文字、出主意都变便宜了。难的还是三件事：问什么，答案信不信，看到的好东西怎么用起来。这个系列做的就是这三件事。

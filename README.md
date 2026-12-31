@@ -9,6 +9,10 @@
 >
 > [![Ask for the materials](https://img.shields.io/badge/Ask%20for%20the%20materials-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already have access? Sign in →](https://img.shields.io/badge/Already%20have%20access%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/)
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 ## What this is
 
 AI has made code, text and ideas cheap to produce. Three things are still hard: deciding what to ask, deciding whether to believe the answer, and doing something useful with everything that turns up. This series works on those.

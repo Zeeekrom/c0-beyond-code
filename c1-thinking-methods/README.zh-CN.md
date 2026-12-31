@@ -9,6 +9,10 @@
 >
 > [![找我要项目材料](https://img.shields.io/badge/%E6%89%BE%E6%88%91%E8%A6%81%E9%A1%B9%E7%9B%AE%E6%9D%90%E6%96%99-f0b44c?style=for-the-badge)](https://invite.evanh.dev/zh/request/) [![已经开通？登录 →](https://img.shields.io/badge/%E5%B7%B2%E7%BB%8F%E5%BC%80%E9%80%9A%EF%BC%9F%E7%99%BB%E5%BD%95%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/zh/c1/)
 
+<a href="images/poster.zh.jpg"><img src="images/poster.zh.jpg" width="300" alt="一页海报"></a>
+
+**一页海报** · [English](images/poster.en.jpg)
+
 ## 想法
 
 AI 工具每个月都在变，用好它的思维变得慢得多：怎么提问题，答案信几分，怎么做出不会悄悄出错的东西，什么交出去、什么留在手里。这些都不用写代码，却天天用得上。

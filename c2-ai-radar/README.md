@@ -9,6 +9,10 @@
 >
 > [![Ask for the materials](https://img.shields.io/badge/Ask%20for%20the%20materials-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already have access? Sign in →](https://img.shields.io/badge/Already%20have%20access%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/c2/)
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 ## The idea
 
 Good ideas turn up every day, and most of them stop at "interesting, I'll come back to it". The AI Radar is where ideas come in: a digest of what is new in AI, every morning and evening. C2 is the radar plus everything that happens after it, until an idea has changed a project or been dropped for a reason.
